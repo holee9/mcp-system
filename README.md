@@ -200,11 +200,13 @@ chore: 빌드/설정 변경
 ## 로드맵
 
 ### Phase 1: 핵심 자동화 (v0.1.0) - 2주
-- [ ] n8n 환경 구축
-- [ ] Cloudflare Tunnel 설정
+- [x] n8n 환경 구축 ✅
+- [x] Cloudflare Tunnel 설정 ✅
+- [x] Tailscale VPN 설정 ✅
+- [x] Form Trigger/Webhook 연동 ✅
+- [x] Form 이메일 알림 구현 ✅
 - [ ] Gitea Webhook 연동
 - [ ] 빌드 트리거 구현
-- [ ] 이메일 알림 구현
 - [ ] 커밋 상태 업데이트
 
 ### Phase 2: AI 통합 (v0.2.0) - 3주
